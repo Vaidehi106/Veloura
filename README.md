@@ -1,6 +1,6 @@
 # Veloura 🖤
 
-**A luxury beauty & skincare e-commerce web application** built with PHP, MySQL, and a custom black & gold design system.
+**A luxury beauty & skincare e-commerce web application** built with PHP, MySQL.
 
 ![PHP](https://img.shields.io/badge/PHP-8.x-777BB4?style=flat&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-8.x-4479A1?style=flat&logo=mysql&logoColor=white)
@@ -55,7 +55,7 @@ veloura/
 
 **1. Clone the repo**
 ```bash
-git clone https://github.com/YOUR_USERNAME/veloura.git
+git clone https://github.com/Vaidehi106/veloura.git
 ```
 
 **2. Move to htdocs**
